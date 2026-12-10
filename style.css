@@ -310,4 +310,25 @@ button:active {
     animation-duration: .01ms !important;
     transition-duration: .01ms !important;
   }
+ /* Music Button */
+.music-control {
+  position: fixed;
+  top: 16px;
+  left: 18px;
+  z-index: 10;
+  background: rgba(95, 9, 42, .8);
+  border: 1px solid #ff83b1;
+  color: white;
+  padding: 9px 15px;
+  font-size: 11px;
+}
+
+/* YES / NO Position Swap */
+.answers.swapped #yesBtn {
+  order: 2;
+}
+
+.answers.swapped #noBtn {
+  order: 1;
+}
 }
